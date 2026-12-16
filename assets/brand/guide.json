@@ -61,32 +61,35 @@
   ],
   "label_fields": [
     [
-      "Origen",
-      "Origen, p. ej. Carrizal, Costa Rica"
+      "Nombre del café",
+      "En grande, p. ej. CATIGUÁ, con «Granos de la mejor calidad seleccionados especialmente para tí.»"
     ],
     [
-      "Variedad",
-      "Variedad de café"
+      "Tueste",
+      "Nivel de tueste, p. ej. Medio"
     ],
     [
-      "Notas",
-      "Notas de cata"
+      "Empaque",
+      "Peso, p. ej. 500 g"
     ],
     [
       "Proceso",
       "Proceso, p. ej. Natural"
     ],
     [
-      "Tueste",
-      "Nivel de tueste"
+      "Región",
+      "Origen, p. ej. Carrizal, CR"
     ],
     [
-      "Empaque",
-      "Presentación, p. ej. 500g en grano"
+      "Altura",
+      "Metros sobre el nivel del mar, p. ej. 1450 m s. n. m."
+    ],
+    [
+      "Notas",
+      "Notas de cata y acidez, p. ej. ciruela madura, caramelo dulce, pecanas, manzana roja; acidez cítrica"
     ]
   ],
   "contact": [
-    "agatacafecr@gmail.com",
-    "@AGATACAFECR"
+    "@ÁGATACAFECR"
   ]
 }

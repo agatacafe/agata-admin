@@ -51,8 +51,8 @@ def brand_guide():
         st.write("• " + rule)
 
     st.subheader("Arte de empaque")
-    for column, filename, caption in zip(st.columns(2), ("wordmark.png", "product-label.png"),
-                                         ("Logotipo manuscrito con el grano de ágata ilustrado", "Etiqueta de producto")):
+    for column, filename, caption in zip(st.columns(2), ("wordmark.png", "back-label.jpg"),
+                                         ("Logotipo manuscrito con el grano de ágata ilustrado", "Etiqueta trasera (Catiguá)")):
         with column:
             st.image(str(BRAND / "reference" / filename), caption=caption, width="stretch")
 
@@ -68,7 +68,7 @@ def brand_guide():
                 st.caption("RGB " + ", ".join(str(int(hex_value[i:i + 2], 16)) for i in (1, 3, 5)))
                 st.write(color["use"])
 
-    st.subheader("Campos de la etiqueta")
+    st.subheader("Campos de la etiqueta trasera")
     st.table({"Campo": [f for f, _ in guide["label_fields"]],
               "Contenido": [c for _, c in guide["label_fields"]]})
     st.caption("Contacto en el empaque: " + " · ".join(guide["contact"]))
