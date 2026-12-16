@@ -10,6 +10,6 @@
     </mask>
   </defs>
   <g transform="rotate(17 150 200)">
-    <ellipse cx="150" cy="200" rx="120" ry="160" fill="#6B7050" mask="url(#cut)"/>
+    <ellipse cx="150" cy="200" rx="120" ry="160" fill="#67733F" mask="url(#cut)"/>
   </g>
 </svg>

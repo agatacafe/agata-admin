@@ -15,23 +15,23 @@
   "colors": [
     {
       "name": "Oliva",
-      "hex": "#7A7F5E",
-      "use": "Fondo del logotipo y superficie principal de la marca."
+      "hex": "#67733F",
+      "use": "Fondo de la etiqueta frontal y color principal de la marca; logo de una tinta sobre fondos claros."
     },
     {
       "name": "Oliva oscuro",
-      "hex": "#6B7050",
-      "use": "Logo y acentos sobre fondos claros; color principal de la interfaz."
+      "hex": "#535D32",
+      "use": "Botones y color principal de la interfaz sobre fondos claros."
     },
     {
       "name": "Salvia",
       "hex": "#CDD3AC",
-      "use": "Fondo de la etiqueta de producto."
+      "use": "Bordes y acentos claros de la interfaz."
     },
     {
       "name": "Crema",
-      "hex": "#FAF4EA",
-      "use": "Logotipo manuscrito y logo sobre oliva."
+      "hex": "#FBF4E7",
+      "use": "Logotipo manuscrito de la etiqueta frontal, fondo claro de la interfaz y logo de una tinta sobre oliva."
     },
     {
       "name": "Tostado",

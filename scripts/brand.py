@@ -34,7 +34,7 @@ def brand_guide():
     st.subheader("Logo")
     st.write(guide["logo"]["description"])
     for column, filename, background, label in zip(st.columns(3),
-            ("agata-bean.svg", "agata-bean-olive.svg", "agata-bean-cream.svg"), ("#7A7F5E", "#FBF7EE", "#7A7F5E"),
+            ("agata-bean.svg", "agata-bean-olive.svg", "agata-bean-cream.svg"), ("#67733F", "#FBF4E7", "#67733F"),
             ("Grano de ágata · a color", "Una tinta · oliva", "Una tinta · crema")):
         with column:
             svg = (BRAND / filename).read_text(encoding="utf-8")
@@ -70,7 +70,7 @@ def brand_guide():
         for column, color in zip(st.columns(3), guide["colors"][start:start + 3]):
             with column:
                 hex_value = color["hex"]
-                st.html(f'<div style="height:64px;background:{hex_value};border:1px solid #7A7F5E;'
+                st.html(f'<div style="height:64px;background:{hex_value};border:1px solid #67733F;'
                         f'border-radius:8px" aria-label="Muestra de color {color["name"]}"></div>')
                 st.write("**" + color["name"] + "**")
                 st.code(hex_value, language=None)

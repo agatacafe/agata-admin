@@ -137,5 +137,5 @@ def mono_svg(color):
 </svg>
 '''
 open(f"{out}/agata-bean.svg", "w", encoding="utf-8").write(color_svg())
-open(f"{out}/agata-bean-olive.svg", "w", encoding="utf-8").write(mono_svg("#6B7050"))
-open(f"{out}/agata-bean-cream.svg", "w", encoding="utf-8").write(mono_svg("#FAF4EA"))
+open(f"{out}/agata-bean-olive.svg", "w", encoding="utf-8").write(mono_svg("#67733F"))
+open(f"{out}/agata-bean-cream.svg", "w", encoding="utf-8").write(mono_svg("#FBF4E7"))

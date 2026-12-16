@@ -1,13 +1,13 @@
 [browser]
 gatherUsageStats = false
 
-# Ágata café web style v1: olive, sage and cream from the product label.
+# Ágata café web style v2: olive and cream from the real front sticker.
 [theme]
 base = "light"
 font = "sans-serif"
 headingFont = "serif"
-primaryColor = "#6B7050"
-backgroundColor = "#FBF7EE"
+primaryColor = "#535D32"
+backgroundColor = "#FBF4E7"
 secondaryBackgroundColor = "#E9ECD9"
 textColor = "#3E4230"
 borderColor = "#CDD3AC"
@@ -19,5 +19,5 @@ showWidgetBorder = true
 primaryColor = "#CDD3AC"
 backgroundColor = "#24261C"
 secondaryBackgroundColor = "#33362A"
-textColor = "#FAF4EA"
+textColor = "#FBF4E7"
 borderColor = "#565B44"
