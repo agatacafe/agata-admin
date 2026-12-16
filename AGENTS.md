@@ -17,7 +17,7 @@ invalid URLs disable only that card; never guess a URL):
 - Capital y aportes: https://agatacafe-equity.streamlit.app/ (`agatacafe/agata-equity`)
 
 All four share `AGATA_PASS` and `AGATA_TOKEN` (a fine-grained token with Contents read/write on
-those four repositories) and an identical `agata_kit/`. The GitHub org needed Streamlit's OAuth app
+those four repositories) and a pinned copy of `agata_kit/` from agatacafe/agata-kit. The GitHub org needed Streamlit's OAuth app
 approved and deploy keys enabled before deploys worked.
 
 ## Brand assets (`assets/brand/`)
