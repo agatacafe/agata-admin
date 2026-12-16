@@ -42,7 +42,6 @@ def app_header():
         text, mark = st.columns([4, 1], vertical_alignment="center")
         with text:
             st.title("Ágata café: administración")
-            st.write("Elija una aplicación para administrar Ágata café. Carrizal, Costa Rica.")
         with mark:
             st.html('<img class="agata-logo" alt="Grano de ágata de Ágata café" '
                     'src="data:image/png;base64,' + encoded + '">')
