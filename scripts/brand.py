@@ -42,6 +42,11 @@ def brand_guide():
             st.html(_swatch(background, f'<img src="data:image/svg+xml;base64,{encoded}" height="110" alt="{label}">'))
             st.caption(label)
             st.download_button("Descargar " + filename, svg, file_name=filename, mime="image/svg+xml")
+    with st.columns([1, 2])[0]:
+        st.image(str(BRAND / "agata-bean-painted.png"), width=140)
+        st.caption("Grano pintado · encabezados de las apps")
+        st.download_button("Descargar agata-bean-painted.png", (BRAND / "agata-bean-painted.png").read_bytes(),
+                           file_name="agata-bean-painted.png", mime="image/png")
     for rule in guide["logo"]["rules"]:
         st.write("• " + rule)
 

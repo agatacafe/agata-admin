@@ -1,13 +1,14 @@
 {
-  "version": "2026-11-22",
+  "version": "2026-12-16",
   "logo": {
     "description": "Un grano de ágata en vector plano, dibujado a partir del grano ilustrado del empaque: una hendidura en arco, capas de ágata onduladas que siguen cada mitad del grano, vetas color crema y un brillo, en tostado, ámbar, miel, arena y crema.",
     "rules": [
-      "Use el grano a color por defecto, sobre fondos oliva, salvia, crema u oscuros.",
+      "Use el grano pintado del empaque (agata-bean-painted.png, recortado con fondo transparente) en los encabezados de las apps, a 80 px en computadora y 60 px en teléfono.",
+      "Use el grano plano a color para el ícono de la pestaña, los tamaños muy pequeños y los reportes PDF.",
       "Use el grano de una tinta (oliva o crema) cuando solo se pueda imprimir un color, como sellos, grabados o bordados.",
       "Mantenga las proporciones originales y el fondo transparente; no agregue una figura de fondo ni cambie los colores de las capas.",
       "Deje alrededor del grano un espacio libre de al menos un cuarto de su ancho.",
-      "La ilustración pintada y el logotipo manuscrito siguen siendo el arte del empaque; el grano plano es para pantallas, íconos y tamaños pequeños.",
+      "El logotipo manuscrito sigue siendo arte del empaque.",
       "Regenere los SVG con scripts/make_logo.py en lugar de editarlos a mano."
     ]
   },

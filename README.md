@@ -38,8 +38,10 @@ card disabled.
 `assets/brand/agata-bean.svg` is a flat vector version of the illustrated
 packaging bean: an S-shaped crease, rippled agate layers that follow each half,
 thin cream veins and a glossy highlight, in roast, amber, honey, sand and cream.
-It carries its own colours, so the header shows it unchanged in light and dark
-themes (80 px on desktop, 60 px on phones). `agata-bean-olive.svg` and
+It is the browser-tab icon and the PDF logo. The headers of the portal and every
+Ágata app show the painted packaging bean instead, cut out on a transparent
+background as `assets/brand/agata-bean-painted.png` by `scripts/cut_painted_bean.py`
+(80 px on desktop, 60 px on phones); it carries its own colours, so it suits both themes. `agata-bean-olive.svg` and
 `agata-bean-cream.svg` are one-colour versions for single-ink uses.
 
 The SVGs are generated; change `scripts/make_logo.py` and run

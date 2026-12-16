@@ -6,7 +6,9 @@ from pathlib import Path
 import streamlit as st
 
 BRAND = Path(__file__).resolve().parents[1] / "assets" / "brand"
-LOGO = BRAND / "agata-bean.svg"
+LOGO = BRAND / "agata-bean.svg"  # flat bean: browser-tab icon
+# The painted agate bean from the packaging, cut out by scripts/cut_painted_bean.py.
+HEADER_LOGO = BRAND / "agata-bean-painted.png"
 
 
 def styles():
@@ -34,8 +36,8 @@ def styles():
 
 
 def app_header():
-    # The full-colour agate bean carries its own brown tones, so it suits both themes.
-    encoded = base64.b64encode(LOGO.read_bytes()).decode("ascii")
+    # The painted bean carries its own colours, so it suits both themes.
+    encoded = base64.b64encode(HEADER_LOGO.read_bytes()).decode("ascii")
     with st.container(key="agata_header"):
         text, mark = st.columns([4, 1], vertical_alignment="center")
         with text:
@@ -43,7 +45,7 @@ def app_header():
             st.write("Elija una aplicación para administrar Ágata café. Carrizal, Costa Rica.")
         with mark:
             st.html('<img class="agata-logo" alt="Grano de ágata de Ágata café" '
-                    'src="data:image/svg+xml;base64,' + encoded + '">')
+                    'src="data:image/png;base64,' + encoded + '">')
 
 
 def service_card(service, url, *, invalid=False):
