@@ -46,7 +46,8 @@ background as `assets/brand/agata-bean-painted.png` by `scripts/cut_painted_bean
 
 The SVGs are generated; change `scripts/make_logo.py` and run
 `python scripts/make_logo.py assets/brand` rather than editing them by hand.
-The painted bean and the script wordmark stay as packaging artwork in
+The real front sticker (print SVGs at 9 × 7 cm and 7 × 9 cm, and a 600 dpi PNG) and the
+Catiguá back label are the packaging artwork in
 `assets/brand/reference/`.
 
 ## Run locally

@@ -51,10 +51,19 @@ def brand_guide():
         st.write("• " + rule)
 
     st.subheader("Arte de empaque")
-    for column, filename, caption in zip(st.columns(2), ("wordmark.png", "back-label.jpg"),
-                                         ("Logotipo manuscrito con el grano de ágata ilustrado", "Etiqueta trasera (Catiguá)")):
-        with column:
-            st.image(str(BRAND / "reference" / filename), caption=caption, width="stretch")
+    reference = BRAND / "reference"
+    front, back = st.columns(2)
+    with front:
+        st.image(str(reference / "Agata_front_9x7cm_600dpi.png"), caption="Etiqueta frontal", width="stretch")
+        st.caption("Archivos para imprimir:")
+        for filename, label, mime in (
+                ("Agata_front_9x7cm.svg", "SVG horizontal 9 × 7 cm", "image/svg+xml"),
+                ("Agata_front_7x9cm.svg", "SVG vertical 7 × 9 cm", "image/svg+xml"),
+                ("Agata_front_9x7cm_600dpi.png", "PNG 9 × 7 cm a 600 dpi", "image/png")):
+            st.download_button(f"Descargar {label}", (reference / filename).read_bytes(), file_name=filename,
+                               mime=mime, key=f"download_{filename}")
+    with back:
+        st.image(str(reference / "back-label.jpg"), caption="Etiqueta trasera (Catiguá)", width="stretch")
 
     st.subheader("Colores")
     for start in range(0, len(guide["colors"]), 3):

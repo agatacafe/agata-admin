@@ -1,10 +1,12 @@
-"""Cut the painted agate bean out of the wordmark artwork into a transparent PNG.
+"""Cut the painted agate bean out of the packaging artwork into a transparent PNG.
 
 Alpha comes from each pixel's colour distance to the olive background, limited to
 a tilted ellipse around the bean so the cream lettering stays out. Edge pixels are
 un-mixed from the olive so no green fringe shows on cream or dark backgrounds.
 
-Regenerate: python scripts/cut_painted_bean.py assets/brand/reference/wordmark.png assets/brand/agata-bean-painted.png
+The committed agata-bean-painted.png was cut from the earlier wordmark artwork
+(olive #7A7F5E, bean centre (593, 904), semi-axes 134 x 179 px, tilt 16.7°). To re-cut from
+the real front sticker, set bg to its olive #67733F and measure the bean again in that image.
 """
 import math
 import sys
