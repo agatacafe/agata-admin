@@ -4,17 +4,22 @@ Regenerate: python scripts/make_logo.py assets/brand
 """
 import math, random, sys
 out = sys.argv[1]
-CX, CY, RX, RY, TILT = 150, 200, 120, 160, 22
+# Proportions and tilt measured from the painted bean (rx/ry 0.75, long axis 17° clockwise).
+CX, CY, RX, RY, TILT = 150, 200, 120, 160, 17
 TOP, BOT = CY-RY, CY+RY
 INK, ROAST, AMBER, HONEY, SAND, CREAM = "#3A1C0A", "#7A3E17", "#A9601F", "#CF923F", "#E8C98F", "#FBF1DC"
 P = lambda pts: "M"+"L".join(f"{x:.1f} {y:.1f}" for x, y in pts)+"Z"
 u = lambda y: (y-TOP)/(BOT-TOP)
 
 def crease(y):
-    # Based on the illustration: one smooth arc (a C, not an S) bowing to the left,
-    # starting right of centre at the top and hooking back into the edge at the base.
-    pts = [(-0.1, 40), (0.0, 32), (0.13, 18), (0.3, 4), (0.5, -8), (0.68, -14), (0.82, -13),
-           (0.92, -4), (1.0, 14), (1.1, 36)]
+    # Traced from the painted bean (darkest groove, followed slice by slice along the long
+    # axis; offsets as a fraction of the half-width). It drops quickly from right of centre at
+    # the top, runs almost straight through the middle, swings well to the left in the lower
+    # third under the bulging right lobe, then hooks back into the edge at the base.
+    pts = [(-0.1, 0.40), (0.0, 0.30), (0.04, 0.24), (0.08, 0.11), (0.13, 0.03), (0.22, -0.02),
+           (0.4, -0.03), (0.5, -0.05), (0.6, -0.10), (0.67, -0.17), (0.73, -0.24), (0.79, -0.28),
+           (0.85, -0.27), (0.91, -0.20), (0.96, -0.08), (1.0, 0.02), (1.1, 0.20)]
+    pts = [(t, x * RX) for t, x in pts]
     t = min(max(u(y), 0), 1)
     for i in range(1, len(pts)-2):
         (t0, p0), (t1, p1), (t2, p2), (t3, p3) = pts[i-1:i+3]
