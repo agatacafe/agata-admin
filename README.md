@@ -20,6 +20,7 @@ links in Ágata café's other apps.
 | Inventory | `agatacafe/agata-inventory` | `INVENTORY_APP_URL` |
 | Reconciliation | `agatacafe/agata-reconciliation` | `RECONCILIATION_APP_URL` |
 | Equity and contributions | `agatacafe/agata-equity` | `EQUITY_APP_URL` |
+| Staff | `agatacafe/agata-staff` | `STAFF_APP_URL` (no default until its deployment is confirmed) |
 
 Each card opens its user-confirmed deployment by default (confirmed 2026-11-21):
 

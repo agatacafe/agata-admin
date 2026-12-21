@@ -24,18 +24,20 @@ class PortalTests(unittest.TestCase):
         app = self.run_app()
         self.assertFalse(app.exception)
         self.assertEqual(app.title[0].value, "Ágata café: administración")
-        self.assertEqual([s.value for s in app.subheader[:4]], [s.title for s in SERVICES])
-        # Every card links to its user-confirmed deployment by default.
+        self.assertEqual([s.value for s in app.subheader[:len(SERVICES)]], [s.title for s in SERVICES])
+        # Every card with a user-confirmed deployment links to it by default; the others stay disabled.
+        confirmed = [s for s in SERVICES if s.setting in DEFAULT_URLS]
         self.assertEqual([(l.proto.label, l.proto.url) for l in app.get("link_button")],
-                         [(f"Abrir {s.title}", DEFAULT_URLS[s.setting]) for s in SERVICES])
-        self.assertFalse(app.button)
+                         [(f"Abrir {s.title}", DEFAULT_URLS[s.setting]) for s in confirmed])
+        self.assertEqual([b.label for b in app.button],
+                         [f"Abrir {s.title}" for s in SERVICES if s.setting not in DEFAULT_URLS])
 
     def test_invalid_override_disables_only_its_card(self):
         app = self.run_app(SALES_APP_URL="javascript:alert(1)")
         self.assertFalse(app.exception)
         self.assertEqual([l.proto.label for l in app.get("link_button")],
                          ["Abrir Inventario", "Abrir Conciliación", "Abrir Capital y aportes"])
-        self.assertEqual([b.label for b in app.button if b.disabled], ["Abrir Ventas"])
+        self.assertEqual([b.label for b in app.button if b.disabled], ["Abrir Ventas", "Abrir Staff"])
 
     def test_configured_url_overrides_default(self):
         app = self.run_app(SALES_APP_URL="https://sales.example.com/")

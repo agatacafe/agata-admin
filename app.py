@@ -20,9 +20,13 @@ SERVICES = (
     Service("equity", "Capital y aportes",
             "Registre los aportes de los socios y mantenga al día la tabla de capitalización.",
             "EQUITY_APP_URL"),
+    Service("staff", "Staff",
+            "Mantenga al día a las personas que trabajan en Ágata y sus puestos.",
+            "STAFF_APP_URL"),
 )
 
 # User-confirmed deployments; the matching setting overrides each one. Never guess URLs.
+# Staff has no default until the user confirms its deployment; set STAFF_APP_URL meanwhile.
 DEFAULT_URLS: dict[str, str] = {
     "SALES_APP_URL": "https://agatacafe-sales.streamlit.app/",
     "INVENTORY_APP_URL": "https://agatacafe-inventory.streamlit.app/",

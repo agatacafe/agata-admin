@@ -1,7 +1,7 @@
 # Ágata café administration
 
 Public Streamlit portal for Ágata café (`app.py`), deployed by the user at
-https://agatacafe-admi.streamlit.app/ from `agatacafe/agata-admin`, branch `main`. It links four
+https://agatacafe-admi.streamlit.app/ from `agatacafe/agata-admin`, branch `main`. It links five
 private apps and holds the brand guide. It reads public settings and local brand assets only:
 no credentials, records or connections to the apps. Interface text is in Spanish
 (user-requested 2026-11-22: the users speak only Spanish); documentation is in English.
@@ -15,9 +15,11 @@ invalid URLs disable only that card; never guess a URL):
 - Inventario: https://agatacafe-inventory.streamlit.app/ (`agatacafe/agata-inventory`)
 - Conciliación: https://agatacafe-reconciliation.streamlit.app/ (`agatacafe/agata-reconciliation`)
 - Capital y aportes: https://agatacafe-equity.streamlit.app/ (`agatacafe/agata-equity`)
+- Staff (`agatacafe/agata-staff`, added 2026-12-21): no default yet; its card stays disabled until
+  `STAFF_APP_URL` is set or the user confirms the deployment URL for `DEFAULT_URLS`.
 
-All four share `AGATA_PASS` and `AGATA_TOKEN` (a fine-grained token with Contents read/write on
-those four repositories) and a pinned copy of `agata_kit/` from agatacafe/agata-kit. The GitHub org needed Streamlit's OAuth app
+All five share `AGATA_PASS` and `AGATA_TOKEN` (a fine-grained token with Contents read/write on
+those five repositories) and a pinned copy of `agata_kit/` from agatacafe/agata-kit. The GitHub org needed Streamlit's OAuth app
 approved and deploy keys enabled before deploys worked.
 
 ## Brand assets (`assets/brand/`)
