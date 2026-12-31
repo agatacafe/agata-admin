@@ -36,8 +36,8 @@ class PortalTests(unittest.TestCase):
         app = self.run_app(SALES_APP_URL="javascript:alert(1)")
         self.assertFalse(app.exception)
         self.assertEqual([l.proto.label for l in app.get("link_button")],
-                         ["Abrir Inventario", "Abrir Conciliación", "Abrir Capital y aportes"])
-        self.assertEqual([b.label for b in app.button if b.disabled], ["Abrir Ventas", "Abrir Staff"])
+                         ["Abrir Inventario", "Abrir Conciliación", "Abrir Capital y aportes", "Abrir Staff"])
+        self.assertEqual([b.label for b in app.button if b.disabled], ["Abrir Ventas"])
 
     def test_configured_url_overrides_default(self):
         app = self.run_app(SALES_APP_URL="https://sales.example.com/")

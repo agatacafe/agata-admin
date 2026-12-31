@@ -15,8 +15,7 @@ invalid URLs disable only that card; never guess a URL):
 - Inventario: https://agatacafe-inventory.streamlit.app/ (`agatacafe/agata-inventory`)
 - Conciliación: https://agatacafe-reconciliation.streamlit.app/ (`agatacafe/agata-reconciliation`)
 - Capital y aportes: https://agatacafe-equity.streamlit.app/ (`agatacafe/agata-equity`)
-- Staff (`agatacafe/agata-staff`, added 2026-12-21): no default yet; its card stays disabled until
-  `STAFF_APP_URL` is set or the user confirms the deployment URL for `DEFAULT_URLS`.
+- Staff: https://agata-staff.streamlit.app/ (`agatacafe/agata-staff`, added 2026-12-21, URL confirmed 2026-12-31)
 
 All five share `AGATA_PASS` and `AGATA_TOKEN` (a fine-grained token with Contents read/write on
 those five repositories) and a pinned copy of `agata_kit/` from agatacafe/agata-kit. The GitHub org needed Streamlit's OAuth app

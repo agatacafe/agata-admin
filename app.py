@@ -26,12 +26,12 @@ SERVICES = (
 )
 
 # User-confirmed deployments; the matching setting overrides each one. Never guess URLs.
-# Staff has no default until the user confirms its deployment; set STAFF_APP_URL meanwhile.
 DEFAULT_URLS: dict[str, str] = {
     "SALES_APP_URL": "https://agatacafe-sales.streamlit.app/",
     "INVENTORY_APP_URL": "https://agatacafe-inventory.streamlit.app/",
     "RECONCILIATION_APP_URL": "https://agatacafe-reconciliation.streamlit.app/",
     "EQUITY_APP_URL": "https://agatacafe-equity.streamlit.app/",
+    "STAFF_APP_URL": "https://agata-staff.streamlit.app/",
 }
 
 

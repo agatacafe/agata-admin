@@ -20,14 +20,15 @@ links in Ágata café's other apps.
 | Inventory | `agatacafe/agata-inventory` | `INVENTORY_APP_URL` |
 | Reconciliation | `agatacafe/agata-reconciliation` | `RECONCILIATION_APP_URL` |
 | Equity and contributions | `agatacafe/agata-equity` | `EQUITY_APP_URL` |
-| Staff | `agatacafe/agata-staff` | `STAFF_APP_URL` (no default until its deployment is confirmed) |
+| Staff | `agatacafe/agata-staff` | `STAFF_APP_URL` |
 
-Each card opens its user-confirmed deployment by default (confirmed 2026-11-21):
+Each card opens its user-confirmed deployment by default (confirmed 2026-11-21; Staff 2026-12-31):
 
 - Sales: https://agatacafe-sales.streamlit.app/
 - Inventory: https://agatacafe-inventory.streamlit.app/
 - Reconciliation: https://agatacafe-reconciliation.streamlit.app/
 - Equity and contributions: https://agatacafe-equity.streamlit.app/
+- Staff: https://agata-staff.streamlit.app/
 
 The defaults live in `DEFAULT_URLS` in `app.py`. A setting in
 `.streamlit/secrets.toml` or an environment variable overrides one; a blank value
